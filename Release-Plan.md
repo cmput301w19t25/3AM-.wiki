@@ -9,5 +9,5 @@
 # User Stories for Project Parts:
 **This is an ongoing checklist of user stories that need to be implemented by each project part:**
 
-# Schedule for Developers:
-**For self reference: **
+# Schedule for Developers (for self-reference):
+Google Calendar: https://calendar.google.com/calendar/b/1?cid=dWFsYmVydGEuY2Ffb2Z2ZXNoNXJsYnNpdXU0NjNhcW42dmh0ZmdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
