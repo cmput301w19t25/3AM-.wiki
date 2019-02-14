@@ -1,4 +1,5 @@
 GNU License:
+
     3AM! is an app for tracking and managing borrowed books between users.
     Copyright (C) 2019  CMPUT301W19T25
 
