@@ -19,6 +19,7 @@
 * US 04.01.01: As a borrower, I want to request a book that is not currently accepted or borrowed.
 * US 04.02.01: As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
 
+***
 
 ### Project Part 4 (MAR 11):
 ##### Goals: 
@@ -48,7 +49,19 @@
 * US 09.01.01: As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 * US 09.02.01: As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
 
+***
+
 ### Project Part 5 (APR 1):
+##### Goals:
+* Cover up holes for any of the above user stories.
+* Add search functionality.
+* Add wow features.
+
+##### User Stories:
+* US 03.01.01: As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
+* US 03.02.01: As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
+
+***
 
 ### User Stories for Project Parts:
 **This is an ongoing checklist of user stories that need to be implemented by each project part:**
@@ -84,8 +97,7 @@
 * US 09.01.01: As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
 * US 09.02.01: As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
 
-"Wow"
-Non-trivial requirement(s) on approval from your TA.
+***
 
 ### Schedule for Developers (for self-reference):
 Google Calendar: https://calendar.google.com/calendar/b/1?cid=dWFsYmVydGEuY2Ffb2Z2ZXNoNXJsYnNpdXU0NjNhcW42dmh0ZmdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
