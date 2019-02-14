@@ -7,6 +7,8 @@
 
 **Borrowed:** A book has been borrowed by another user and is currently unavailable.
 
+**Profile:**  Information about an individual user (see owner, borrower ). Along with name, also includes address, phone number and other  personal information to allow contact when exchanging books (pcmag.com)
+
 **Requested:** A status to notify the owner that one or more users are interested in borrowing their book.
 
 **Accepted:** An owner has accepted a request to lend the book to a user. The book becomes unavailable and the owner can specify a location for pickup.
