@@ -49,7 +49,7 @@
 29. As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
 30. As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
-#Wow feature 1
+# Wow feature 1
 # User story for Chat functionality 
 2. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
 3. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
@@ -108,4 +108,4 @@ Basic flow:
 6. Review posted is displayed
 
 
-#Wow feature 3
+# Wow feature 3
