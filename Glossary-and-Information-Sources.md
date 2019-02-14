@@ -1,5 +1,29 @@
 # Glossary
 **This is a list of special terminology commonly used in the project:**
 
+**Owner/Lender:** The user that owns book(s). They have the ability to lend such books to other users, receive a returned book, read the details of their own books, add books to their collection, edit/view them, and delete them.
+
+**Borrower:** The user that holds a particular book currently. The user can return the book, search the entire collection of available books with keywords, request a book, and notified of an accepted request.
+
+**Borrowed:** A book has been borrowed by another user and is currently unavailable.
+
+**Requested:** A status to notify the owner that one or more users are interested in borrowing their book.
+
+**Accepted:** An owner has accepted a request to lend the book to a user. The book becomes unavailable and the owner can specify a location for pickup.
+
+**Available:** A book is made available when no user is currently borrowing the book.
+
+**Geolocation:** A geographical location that the application uses to specify pickup locations of books.
+
+**Firebase:** Google's mobile platform that manages all data real-time in the database. 
+
+**User:**
+
+**Book:** The book that is owned by a certain owner, containing a title, author name, ISBN, photo (optional) and a summary of the book (WOW factor extracted from online). The book also contains a status indicating whether it's available, requested, accepted, or borrowed.
+
+**ISBN:** A unique identification number of a given book.
+
+
+
 # Information Sources
 **This is a list of useful information and links to related products (including slides from labs):**
