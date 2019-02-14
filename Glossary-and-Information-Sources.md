@@ -7,7 +7,7 @@
 
 **Borrowed:** A book has been borrowed by another user and is currently unavailable.
 
-**Profile:**  Information about an individual user. Along with name, also includes address, phone number and other  personal information to allow contact when exchanging books 
+**Profile:**  Information about an individual user. Along with name, also includes address, phone number and other  personal information to allow contact when exchanging books.
 
 **Requested:** A status to notify the owner that one or more users are interested in borrowing their book.
 
@@ -25,8 +25,7 @@
 
 **Book:** The book that is owned by a certain owner, containing a title, author name, ISBN, photo (optional) and a summary of the book (WOW factor extracted from online). The book also contains a status indicating whether it's available, requested, accepted, or borrowed.
 
-**Book Description** a form of literary criticism in which a book is simply described  or analyzed based on content, style, and merit. A book description may be directly form the author, a reader’s opinion piece, summary of the plot or scholarly review.
-
+**Book Description:** a form of literary criticism in which a book is simply described  or analyzed based on content, style, and merit. A book description may be directly form the author, a reader’s opinion piece, summary of the plot or scholarly review.
 
 **ISBN:** A unique identification number of a given book.
 
