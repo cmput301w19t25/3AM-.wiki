@@ -50,7 +50,7 @@
 30. As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
 #Wow feature 1
-1. Chat functionality between users. 
+# User story for Chat functionality 
 2. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
 3. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
 4. As an owner, I want to contact the an old borrower of my book so that I can ask about a damage caused (reeped page or writings).
@@ -58,7 +58,7 @@
 6. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 7. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
 
-# Use case for wow feature
+# Use case for wow feature 1
 
 Participating actor: Book owner/borrower
 
@@ -79,3 +79,32 @@ Basic flow:
 5. message is sent 
 6. message sent is displayed
 
+#Wow feature 2
+#User story for reviews 
+1. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
+2. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
+3. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
+
+# Use case for wow feature 2
+Participating actor: Book owner/borrower
+
+Goal: Write a review.
+
+Trigger: 1.pressing review button.
+         2. Having a review to post.
+
+Precondition: 1.
+              2. 
+
+Postcondition: User posts a review.
+
+Basic flow: 
+1. User is prompted to enter review 
+2. user enters a review
+3. User is prompted to click post review 
+4. user clicks post review
+5. Review is posted 
+6. Review posted is displayed
+
+
+#Wow feature 3
