@@ -33,7 +33,9 @@
 
 [Android API Reference](https://developer.android.com/reference/)
 
-[EPL Mobile](https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en) App that lets users borrow books from Edmonton's public library.
+[EPL Mobile](https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en)
+
+App that lets users borrow books from Edmonton's public library.
 
 [Handy Library App](https://play.google.com/store/apps/details?id=com.handylibrary.main&hl=en_US)
 
