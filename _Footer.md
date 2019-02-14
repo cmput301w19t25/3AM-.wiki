@@ -1,4 +1,4 @@
-3AM! is an app for tracking and managing borrowed books between users.
+    3AM! is an app for tracking and managing borrowed books between users.
     Copyright (C) 2019  CMPUT301W19T25
 
     This program is free software: you can redistribute it and/or modify
