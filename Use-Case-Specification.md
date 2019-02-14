@@ -79,9 +79,9 @@ Basic flow:
 5. message is sent 
 6. message sent is displayed
 
-#Wow feature 2
+# Wow feature 2
 
-#User story for reviews 
+# User story for reviews 
 1. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
 2. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
 3. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
