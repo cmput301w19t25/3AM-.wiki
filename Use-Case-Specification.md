@@ -58,38 +58,20 @@
 6. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 7. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
 
-# use case for wow feature
+# Use case for wow feature
 
-Participating actor: Book owner
+Participating actor: Book owner/borrower
 
-Goal: Chat with borrower.
-
-Trigger: pressing chat button.
-
-Precondition: borrower borrowing owner's book.
-
-Postcondition: owner sends message to the borrower of their book.
-
-basic flow: 
-1. User is prompted to enter message
-2. user enters a message
-3. User is prompted to click send 
-4. user clicks send 
-5. message is sent 
-6. message sent is displayed
-
-
-Participating actor: Book borrower
-
-Goal: Chat with book owner.
+Goal: Chat with borrower/owner.
 
 Trigger: pressing chat button.
 
-Precondition: opening the app...
+Precondition: 1.borrower borrowing owner's book. (case of owner)
+              2. User has a message to send to owner/borrower.
 
-Postcondition: borrower sends message to a potential book lender/owner.
+Postcondition: owner(borrower) sends message to the borrower(owner) of their book.
 
-basic flow: 
+Basic flow: 
 1. User is prompted to enter message
 2. user enters a message
 3. User is prompted to click send 
