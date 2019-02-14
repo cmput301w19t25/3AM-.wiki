@@ -80,6 +80,7 @@ Basic flow:
 6. message sent is displayed
 
 #Wow feature 2
+
 #User story for reviews 
 1. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
 2. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
