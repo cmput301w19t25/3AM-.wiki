@@ -21,7 +21,7 @@
 
 **User:** A person who uses the 3AM- application. The person can be an owner, and/or a borrower.
 
-**Username:** a word, phrase, number or combination of characters that uniquely identifies a user on software, a website, a computer or any computing device or related service that requires user authentication. It  is a distinctive alphabetical and numerical set of characters used to identify and gain access to a computing system.
+**Username:** a word, phrase, number or combination of characters that uniquely identifies a user (borrower or lender). It  is a distinctive alphabetical and numerical set of characters used to identify and gain access to the system.
 
 **Book:** The book that is owned by a certain owner, containing a title, author name, ISBN, photo (optional) and a summary of the book (WOW factor extracted from online). The book also contains a status indicating whether it's available, requested, accepted, or borrowed.
 
