@@ -48,3 +48,52 @@
 # Location
 29. As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
 30. As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I can know where to pick it up.
+
+#Wow feature 1
+1. Chat functionality between users. 
+2. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
+3. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
+4. As an owner, I want to contact the an old borrower of my book so that I can ask about a damage caused (reeped page or writings).
+5. As an owner, I want to contact the an old borrower of my book so that I can charge them for causing damage on my book.
+6. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
+7. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
+
+# use case for wow feature
+
+Participating actor: Book owner
+
+Goal: Chat with borrower.
+
+Trigger: pressing chat button.
+
+Precondition: borrower borrowing owner's book.
+
+Postcondition: owner sends message to the borrower of their book.
+
+basic flow: 
+1. User is prompted to enter message
+2. user enters a message
+3. User is prompted to click send 
+4. user clicks send 
+5. message is sent 
+6. message sent is displayed
+
+
+Participating actor: Book borrower
+
+Goal: Chat with book owner.
+
+Trigger: pressing chat button.
+
+Precondition: opening the app...
+
+Postcondition: borrower sends message to a potential book lender/owner.
+
+basic flow: 
+1. User is prompted to enter message
+2. user enters a message
+3. User is prompted to click send 
+4. user clicks send 
+5. message is sent 
+6. message sent is displayed
+
