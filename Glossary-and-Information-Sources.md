@@ -42,7 +42,8 @@
 
 [EPL Mobile](https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en)
 
-App that lets users borrow books from Edmonton's public library.
+App that lets users borrow books from the Edmonton Public Library. Our app is similar, although a more
+informal version of EPL, with a bigger focus on lending between features. We can also interpret different libraries holding specific books as owners instead.
 
 [Handy Library App](https://play.google.com/store/apps/details?id=com.handylibrary.main&hl=en_US)
 
