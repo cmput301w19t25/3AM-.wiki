@@ -27,6 +27,20 @@
 # Information Sources
 **This is a list of useful information and links to related products (including slides from labs):**
 
+[Firebase Reference](https://firebase.google.com/docs/reference/) 
+
+[Java Documentation](https://docs.oracle.com/javase/8/docs/)
+
+[Android API Reference](https://developer.android.com/reference/)
+
+[EPL Mobile](https://play.google.com/store/apps/details?id=com.bibliocommons.epl&hl=en) App that lets users borrow books from Edmonton's public library.
+
 [Handy Library App](https://play.google.com/store/apps/details?id=com.handylibrary.main&hl=en_US)
+
 The following app has similar features in that it manages a personal book collection or home library, handles scanning of ISBN codes to get book details, allows searching for books online, keeps track of books that an owner may lend to or borrow from friends, and filter books from their collection. This will be a very helpful resource for us.
+
+[Kijiji](https://play.google.com/store/apps/details?id=com.ebay.kijiji.ca)
+
+Kijiji's purpose of buying and selling items is very similar to what our app does but only with books. Kijiji also has some features such as searching and filtering that will be implemented in our app. We can use the app's style to guide design decisions as well.
+
 
