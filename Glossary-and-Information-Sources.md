@@ -15,14 +15,13 @@
 
 **Geolocation:** A geographical location that the application uses to specify pickup locations of books.
 
-**Firebase:** Google's mobile platform that manages all data real-time in the database. 
+**Firebase:** Google's mobile platform that manages all data real-time in the database. The following application will use Firebase as its backend platform to update the states of the data at any given time.
 
-**User:**
+**User:** A person who uses the 3AM- application. The person can be an owner, and/or a borrower.
 
 **Book:** The book that is owned by a certain owner, containing a title, author name, ISBN, photo (optional) and a summary of the book (WOW factor extracted from online). The book also contains a status indicating whether it's available, requested, accepted, or borrowed.
 
 **ISBN:** A unique identification number of a given book.
-
 
 
 # Information Sources
