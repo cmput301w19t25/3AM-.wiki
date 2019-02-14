@@ -26,3 +26,7 @@
 
 # Information Sources
 **This is a list of useful information and links to related products (including slides from labs):**
+
+[Handy Library App](https://play.google.com/store/apps/details?id=com.handylibrary.main&hl=en_US)
+The following app has similar features in that it manages a personal book collection or home library, handles scanning of ISBN codes to get book details, allows searching for books online, keeps track of books that an owner may lend to or borrow from friends, and filter books from their collection. This will be a very helpful resource for us.
+
