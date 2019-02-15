@@ -1,3 +1,3 @@
 <!--- TODO: Create the storyboard/UI with Adobe XD. Note: May need to flatten images if TA doesn't like XD format. -->
 Storyboard Link: https://xd.adobe.com/view/c9b80d79-1ae3-4067-4920-30fb6829b8ae-bf89/
-To navigate, press the buttons indicated in the prototype (the clickable buttons flash blue). The comments can be found on the right-hand side of the webpage. NOTE: COMMENTS TAKE A WHILE TO SHOW ON THE FOLLOWING STORYBOARD.
+To navigate, press the buttons indicated in the prototype (the clickable buttons flash blue). The comments can be found on the right-hand side of the webpage, and are denoted as an orange circle in the prototype view. NOTE: COMMENTS TAKE A WHILE TO SHOW ON THE FOLLOWING STORYBOARD.
