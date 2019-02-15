@@ -62,7 +62,7 @@
 * Name: SendMessage
 * Participating actor: Book owner, book borrower.
 * Goal: Send a message to borrower or owner.
-* Trigger: pressing chat button.
+* Trigger: Pressing chat button.
 * Precondition: User has a message to send to owner/borrower.
 * Postcondition: User sends message to the borrower/owner of the given book, and the other user receives the message.
 
@@ -79,7 +79,8 @@ Basic Flow:
 1. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
 
 ### Use Case(s) for Reviews/Reputation of Users:
-* Participating actor: Book Owner
+* Name: WriteReviewForUser
+* Participating actor: Book owner, book borrower.
 * Goal: Write a review.
 * Trigger: The owner has finished scanning his book.
 * Precondition: 
