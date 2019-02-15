@@ -58,15 +58,16 @@
 5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
 
-### Use Case for Instant Messaging
-Participating actor: Book owner/borrower
-Goal: Chat with borrower/owner.
-Trigger: pressing chat button.
-Precondition: 
-1. Borrower borrowing owner's book (case of owner).
-2. User has a message to send to owner/borrower.
-Postcondition: Owner(borrower) sends message to the borrower (owner) of their book.
+### Use Case(s) for Instant Messaging
+* Name: SendMessage
+* Participating actor: Book owner, book borrower.
+* Goal: Send a message to borrower or owner.
+* Trigger: pressing chat button.
+* Precondition: User has a message to send to owner/borrower.
+* Postcondition: User sends message to the borrower/owner of the given book.
+
 Basic Flow: 
+
 1. User is prompted to enter message
 2. user enters a message
 3. User is prompted to click send 
@@ -79,7 +80,7 @@ Basic Flow:
 ### User Stories:
 1. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
 
-### Use Case for Reviews/Reputation of Users:
+### Use Case(s) for Reviews/Reputation of Users:
 * Participating actor: Book Owner
 * Goal: Write a review.
 * Trigger: The owner has finished scanning his book.
@@ -89,10 +90,10 @@ Basic Flow:
 * Postcondition: The borrower's profile contains the newly added review.
 
 Basic flow:
- 
+
 1. User is prompted by the app whether he wants to create a review towards the borrower.
 2. User enters a rating from 0 to 5 stars.
-3. User may elaborate by entering review in a text field. 
+3. User may elaborate by entering a text review in the field provided. 
 4. User presses post review button.
 5. User's review is added to the borrower's profile.
 
