@@ -49,13 +49,13 @@
 30. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
 # Wow Feature 1
-# User story for Chat functionality 
-2. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
-3. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
-4. As an owner, I want to contact the an old borrower of my book so that I can ask about a damage caused (reeped page or writings).
-5. As an owner, I want to contact the an old borrower of my book so that I can charge them for causing damage on my book.
-6. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
-7. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
+# User story for Chat Functionality 
+1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
+2. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
+3. As an owner, I want to contact the an old borrower of my book so that I can ask about a damage caused (reeped page or writings).
+4. As an owner, I want to contact the an old borrower of my book so that I can charge them for causing damage on my book.
+5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
+6. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
 
 # Use Case for Wow Feature 1
 
@@ -70,7 +70,7 @@ Precondition: 1.borrower borrowing owner's book. (case of owner)
 
 Postcondition: owner(borrower) sends message to the borrower(owner) of their book.
 
-Basic flow: 
+Basic Flow: 
 1. User is prompted to enter message
 2. user enters a message
 3. User is prompted to click send 
