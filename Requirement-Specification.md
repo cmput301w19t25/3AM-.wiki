@@ -10,24 +10,24 @@
 7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
 
 # User profile
-8. As an owner or borrower, I want a profile with a unique username and my contact information, so that I can log information.
-9. As an owner or borrower, I want to edit the contact information in my profile, so that if I entered wrong information or need to update my information I am able to do so with ease.
+8. As an owner or borrower, I want a profile with a unique username and my contact information, so that any information I store belongs to my user profile and can be kept and referenced later.
+9. As an owner or borrower, I want to edit the contact information in my profile, so that if I entered wrong information or need to update my information I am able to do so.
 10. As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can see what the user's profile contains and so that I may be able to contact them through their contact information in the profile description.
 
 # Searching
 11. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can more specifically lookup books that I’m looking for more efficiently, and not redundantly look at books that aren’t even available.
-12. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I know what book it is and who it belongs to.
+12. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I know what book it is, who it belongs to, and create a request on said book.
 
 # Requesting 
 13. As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can read it.
 14. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can track which book belongs to who and what the book is about.
-15. As an owner, I want to be notified of a request, so that I can accept/decline the request on time.
+15. As an owner, I want to be notified of a request, so that I can accept/decline the requests.
 16. As an owner, I want to view all the requests on one of my books, so that I can check all the requests on the selected book and be able to see how many requests there are.
  
 # Accepting
 17. As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This will help me lend out my book and decline other requests that are piling up on the book.
-18. As an owner, I want to decline a request on one of my books, so that the person is notified that I as the owner am unwilling to lend out my book to the requester.
-19. As a borrower, I want to be notified of an accepted request, so that I can pick the book.
+18. As an owner, I want to decline a request on one of my books, so that the person is notified that I, as the owner, am unwilling to lend out my book to the requester, or have accepted a request already.
+19. As a borrower, I want to be notified of an accepted request, so that I know that the owner accepted my request, or if I should look for another owner who owns the same book.
 20. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about.
 
 # Borrowing
