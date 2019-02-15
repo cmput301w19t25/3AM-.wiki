@@ -4,10 +4,10 @@
 1. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can differentiate books amongst each other.
 2. As an owner, I want the book description by scanning it off the book (at least the ISBN), so that I don’t have to waste time typing the details in.
 3. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can tell whether I can borrow a book as a borrower, or to get the current status of each of my owned books.
-4. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track and take actions on what is to be done with the necessary information received.
-5. As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type(status) I currently am interested in checking.
-6. As an owner, I want to view and edit a book description in my books, so that if I entered wrong information or need to update my information I am able to do so with ease.
-7. As an owner, I want to delete a book in my books, so that I can replace it with newer editions.
+4. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track each book's status.
+5. As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.
+6. As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs.
+7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
 
 # User profile
 8. As an owner or borrower, I want a profile with a unique username and my contact information, so that I can log information.
