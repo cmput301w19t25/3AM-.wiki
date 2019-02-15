@@ -61,6 +61,17 @@
 * US 03.01.01: As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
 * US 03.02.01: As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
 
+##### Wow Feature User Stories:
+1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
+2. As an owner, I want to contact a person who previously borrowed one of my books so that I can give them back a bookmark that they forgot.
+3. As an owner, I want to contact the borrower of my book so that I know the specific return location is.
+4. As an owner, I want to contact the old borrower of my book so that I can charge them for causing damage on my book.
+5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
+6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
+7. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
+8. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
+9. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
+
 ***
 
 ### User Stories for Project Parts:
