@@ -1,4 +1,4 @@
-**The rationales for each use case specified in the project requirements:**
+**The rationales for each user story specified in the project requirements:**
 
 # Books
 1. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can differentiate books amongst each other.
