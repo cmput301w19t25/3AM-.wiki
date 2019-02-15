@@ -77,23 +77,22 @@ Basic Flow:
 # Wow Feature 2: Reviews/Reputation of Users
 
 ### User Stories:
-1. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
-2. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
-3. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
+1. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
 
 ### Use Case for Reviews/Reputation of Users:
-Participating actor: Book owner/borrower
-Goal: Write a review.
-Trigger: 1.pressing review button.
-         2. Having a review to post.
-Precondition: 1.
-              2. 
-Postcondition: User posts a review.
-Basic flow: 
-1. User is prompted to enter review 
-2. user enters a review
-3. User is prompted to click post review 
-4. user clicks post review
-5. Review is posted 
-6. Review posted is displayed
+* Participating actor: Book Owner
+* Goal: Write a review.
+* Trigger: The owner has finished scanning his book.
+* Precondition: 
+  * The owner wants to write a review.
+  * The owner received his book.
+* Postcondition: The borrower's profile contains the newly added review.
+
+Basic flow:
+ 
+1. User is prompted by the app whether he wants to create a review towards the borrower.
+2. User enters a rating from 0 to 5 stars.
+3. User may elaborate by entering review in a text field. 
+4. User presses post review button.
+5. User's review is added to the borrower's profile.
 
