@@ -64,16 +64,14 @@
 * Goal: Send a message to borrower or owner.
 * Trigger: pressing chat button.
 * Precondition: User has a message to send to owner/borrower.
-* Postcondition: User sends message to the borrower/owner of the given book.
+* Postcondition: User sends message to the borrower/owner of the given book, and the other user receives the message.
 
 Basic Flow: 
 
-1. User is prompted to enter message
-2. user enters a message
-3. User is prompted to click send 
-4. user clicks send 
-5. message is sent 
-6. message sent is displayed
+1. App displays the chat history (if any) between other user, and provides a text field for user to write message.
+2. User enters a message, or any attachments they want to send.
+3. User presses the send button. 
+4. The message is sent and displayed in the current view.
 
 # Wow Feature 2: Reviews/Reputation of Users
 
