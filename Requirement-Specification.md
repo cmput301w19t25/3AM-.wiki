@@ -31,10 +31,9 @@
 20. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about.
 
 # Borrowing
-21. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can forgo the hassle of entering it by hand.
-22. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can forgo the hassle of entering it by hand.
-23. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can forgo the hassle of entering it by hand.
-
+21. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can forgo the hassle of entering it by hand and let the app know that the status of the book is "borrowed".
+22. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can forgo the hassle of entering it by hand and let the app know that I have acknowledged the status of the book has changed to "borrowed."
+23. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can track which books I am currently borrowing and which books I should consider returning.
 
 # Returning
 24. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that I can forgo the hassle of entering it by hand.
@@ -42,14 +41,14 @@
 
 # Photograph
 26. As an owner, I want to optionally attach a photograph to a book of mine, so that I can quickly identify the book from the picture and show its condition to the borrowers.
-27. As an owner, I want to delete any attached photograph for a book of mine, so that I can update the photograph.
+27. As an owner, I want to delete any attached photograph for a book of mine, so that I can update the condition of the book.
 28. As an owner or borrower, I want to view any attached photograph for a book, so that I can get an idea of the condition of the book.
 
 # Location
-29. As an owner, I want to specify a geolocation on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
-30. As a borrower, I want to view the geolocation of where to receive a book I will be borrowing, so that I can know where to pick it up.
+29. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
+30. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
-# Wow feature 1
+# Wow Feature 1
 # User story for Chat functionality 
 2. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
 3. As an owner, I want to contact an old borrower of my book so that I can give them back a bookmark that they forgot in my book.
@@ -58,7 +57,7 @@
 6. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 7. As a borrower, I want to be able to chat with the owner of the book so that I can tell them that I received the wrong book.
 
-# Use case for wow feature 1
+# Use Case for Wow Feature 1
 
 Participating actor: Book owner/borrower
 
@@ -79,14 +78,14 @@ Basic flow:
 5. message is sent 
 6. message sent is displayed
 
-# Wow feature 2
+# Wow Feature 2
 
-# User story for reviews 
+# User Story for Reviews 
 1. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
 2. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
 3. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
 
-# Use case for wow feature 2
+# Use Case for Wow Feature 2
 Participating actor: Book owner/borrower
 
 Goal: Write a review.
@@ -107,5 +106,3 @@ Basic flow:
 5. Review is posted 
 6. Review posted is displayed
 
-
-# Wow feature 3
