@@ -68,9 +68,8 @@
 4. As an owner, I want to contact the old borrower of my book so that I can charge them for causing damage on my book.
 5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
-7. As a borrower, I want reviews available so that I can expect something out of the books I'm borrowing.
-8. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
-9. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
+7. As an owner, I want to have reviews on my book so that I can impact borrowers to borrow my book.
+8. As an owner, I want to have reviews on my book so that my borrowers know what to expect of my books.
 
 ***
 
