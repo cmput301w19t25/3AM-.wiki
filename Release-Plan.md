@@ -2,20 +2,26 @@
 ### Project Part 3 (FEB 25):
 ##### Goals: 
 * Create UML diagram for application.
+* Have scanning functionality working.
 * Finish user interface for home screen and navigation (this lets everything else fall into place).
 * Have back-end server functionality working.
 * Create use-cases and test-cases.
-* Maybe: Have camera functionality working.
+* Maybe:Have camera functionality working.
 
 ##### User Stories:
+*Story Points: 1 week* 
 * US 01.01.01: As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 * US 01.03.01: As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 * US 01.04.01: As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 * US 01.06.01: As an owner, I want to view and edit a book description in my books.
 * US 01.07.01: As an owner, I want to delete a book in my books.
+
+Story Points: 3 days 
 * US 02.01.01: As an owner or borrower, I want a profile with a unique username and my contact information.
 * US 02.02.01: As an owner or borrower, I want to edit the contact information in my profile.
 * US 02.03.01: As an owner or borrower, I want to retrieve and show the profile of a presented username.
+
+Story Points: 2 days 
 * US 04.01.01: As a borrower, I want to request a book that is not currently accepted or borrowed.
 * US 04.02.01: As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
 
@@ -25,7 +31,6 @@
 ##### Goals: 
 * Have profile stuff working.
 * Have camera functionality working.
-* Have scanning functionality working.
 * Implement geo location using Google Maps.
 * Finish user interface for all stories.
 
