@@ -9,6 +9,7 @@
 * Maybe:Have camera functionality working.
 
 ##### User Stories:
+
 *Story Points: 2 days* 
 * US 01.02.01: As an owner, I want the book description by scanning it off the book (at least the ISBN).
 * US 06.01.01: As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
@@ -28,7 +29,7 @@
 * US 02.02.01: As an owner or borrower, I want to edit the contact information in my profile.
 * US 02.03.01: As an owner or borrower, I want to retrieve and show the profile of a presented username.
 
-*Story Points: 2 days *
+*Story Points: 2 days*
 * US 04.01.01: As a borrower, I want to request a book that is not currently accepted or borrowed.
 * US 04.02.01: As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
 
@@ -42,6 +43,7 @@
 * Finish user interface for all stories.
 
 ##### User Stories:
+
 *Story Points: 2 days* 
 * US 01.05.01: As an owner, I want to view a list of all my books, filtered by status.
 * US 04.03.01: As an owner, I want to be notified of a request.
