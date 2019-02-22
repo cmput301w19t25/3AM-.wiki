@@ -77,7 +77,7 @@
 * US 03.02.01: As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
 
 ##### Wow Feature User Stories:
-*Story Points:1 week * 
+*Story Points:1 week* 
 1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
 2. As an owner, I want to contact a person who previously borrowed one of my books so that I can give them back a bookmark that they forgot.
 3. As an owner, I want to contact the borrower of my book so that I know the specific return location is.
