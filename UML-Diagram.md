@@ -1,0 +1,1 @@
+ UML class diagram of the most important classes, interfaces, and relationships
