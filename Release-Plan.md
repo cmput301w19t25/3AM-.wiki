@@ -86,6 +86,7 @@
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
 
 *Story Points: 1 day* 
+
 7. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
 
 ***
