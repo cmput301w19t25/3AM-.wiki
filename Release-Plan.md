@@ -9,8 +9,9 @@
 * Maybe:Have camera functionality working.
 
 ##### User Stories:
+February 19th 
 
-*Story Points: February 19th* 
+*Story Points*
 
 *8 points*
 * US 01.02.01: As an owner, I want the book description by scanning it off the book (at least the ISBN).
@@ -27,7 +28,9 @@
 *5 points*
 * US 07.02.01: As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
-*Story Points: February 27th* 
+February 27th 
+
+*Story Points*
 
 *6 points*
 * US 01.01.01: As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
@@ -74,7 +77,9 @@
 
 ##### User Stories:
 
-*Story Points: March 5th* 
+March 5th
+
+*Story Points*
 
 *7 points*
 * US 01.05.01: As an owner, I want to view a list of all my books, filtered by status.
@@ -98,7 +103,9 @@
 *4 points*
 * US 05.04.01: As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 
-*Story Points: March 7th* 
+March 7th
+
+*Story Points*
 
 *3 points*
 * US 06.03.01: As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
@@ -112,7 +119,9 @@
 *5 points*
 * US 08.03.01: As an owner or borrower, I want to view any attached photograph for a book.
 
-*Story Points: March 10th* 
+March 10th
+
+*Story Points*
 
 *9 points*
 * US 09.01.01: As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
@@ -129,7 +138,9 @@
 * Add wow features.
 
 ##### User Stories:
-*Story Points: March 13th* 
+March 13th
+
+*Story Points* 
 
 *6 points*
 * US 03.01.01: As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
@@ -158,8 +169,10 @@
 *3 points*
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
 
-*Story Points: March 25th* 
+March 25th
 
+
+*Story Points*
 
 *7 points*
 7. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
