@@ -10,7 +10,7 @@
 
 ##### User Stories:
 
-*Story Points: February 19th*
+*Story Points: February 19th* 
 * US 01.02.01: As an owner, I want the book description by scanning it off the book (at least the ISBN).
 * US 06.01.01: As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 * US 06.02.01: As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
