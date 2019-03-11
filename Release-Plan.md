@@ -9,9 +9,9 @@
 * Maybe:Have camera functionality working.
 
 ##### User Stories:
-February 19th 
+#### February 19th 
 
-*Story Points*
+### *Story Points*
 
 *8 points*
 * US 01.02.01: As an owner, I want the book description by scanning it off the book (at least the ISBN).
@@ -28,9 +28,9 @@ February 19th
 *5 points*
 * US 07.02.01: As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
-February 27th 
+#### February 27th 
 
-*Story Points*
+#### *Story Points*
 
 *6 points*
 * US 01.01.01: As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
@@ -47,7 +47,8 @@ February 27th
 *2 points*
 * US 01.07.01: As an owner, I want to delete a book in my books.
 
-*Story Points: March 1st* 
+ #### March 1st
+##### *Story Points:*
 
 *5 points*
 * US 02.01.01: As an owner or borrower, I want a profile with a unique username and my contact information.
@@ -58,7 +59,8 @@ February 27th
 *3 points*
 * US 02.03.01: As an owner or borrower, I want to retrieve and show the profile of a presented username.
 
-*Story Points: March 3rd*
+### March 3rd
+#### *Story Points*
 
 *3 points*
 * US 04.01.01: As a borrower, I want to request a book that is not currently accepted or borrowed.
@@ -77,9 +79,9 @@ February 27th
 
 ##### User Stories:
 
-March 5th
+#### March 5th
 
-*Story Points*
+##### *Story Points*
 
 *7 points*
 * US 01.05.01: As an owner, I want to view a list of all my books, filtered by status.
@@ -103,9 +105,9 @@ March 5th
 *4 points*
 * US 05.04.01: As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 
-March 7th
+##### March 7th
 
-*Story Points*
+#### *Story Points*
 
 *3 points*
 * US 06.03.01: As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
@@ -119,9 +121,9 @@ March 7th
 *5 points*
 * US 08.03.01: As an owner or borrower, I want to view any attached photograph for a book.
 
-March 10th
+#### March 10th
 
-*Story Points*
+##### *Story Points*
 
 *9 points*
 * US 09.01.01: As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
@@ -138,9 +140,9 @@ March 10th
 * Add wow features.
 
 ##### User Stories:
-March 13th
+##### March 13th
 
-*Story Points* 
+##### *Story Points* 
 
 *6 points*
 * US 03.01.01: As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
@@ -169,10 +171,9 @@ March 13th
 *3 points*
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
 
-March 25th
+#### March 25th
 
-
-*Story Points*
+#### *Story Points*
 
 *7 points*
 7. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
