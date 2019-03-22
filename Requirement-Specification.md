@@ -1,25 +1,34 @@
 **The rationales for each user story specified in the project requirements:**
 
 # Books
-1. As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can differentiate books amongst each other.
+1. <s>As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can differentiate books amongst each other. </s>
+
 2. As an owner, I want the book description by scanning it off the book (at least the ISBN), so that I don’t have to waste time typing the details in.
-3. As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can tell whether I can borrow a book as a borrower, or to get the current status of each of my owned books.
-4. As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track each book's status.
-5. As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.
+
+3.<s> As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can tell whether I can borrow a book as a borrower, or to get the current status of each of my owned books.<s>
+
+4. <s>As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track each book's status.<s>
+
+5.<s> As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.<s>
+
 6. As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs.
 7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
 
 # User profile
-8. As an owner or borrower, I want a profile with a unique username and my contact information, so that any information I store belongs to my user profile and can be kept and referenced later.
+8.<s> As an owner or borrower, I want a profile with a unique username and my contact information, so that any information I store belongs to my user profile and can be kept and referenced later.<s>
+
 9. As an owner or borrower, I want to edit the contact information in my profile, so that if I entered wrong information or need to update my information I am able to do so.
-10. As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can see what the user's profile contains and so that I may be able to contact them through their contact information in the profile description.
+
+10. <s>As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can see what the user's profile contains and so that I may be able to contact them through their contact information in the profile description.<s>
 
 # Searching
-11. As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can more specifically lookup books that I’m looking for more efficiently, and not redundantly look at books that aren’t even available.
-12. As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I know what book it is, who it belongs to, and create a request on said book.
+11. <s>As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords, so that I can more specifically lookup books that I’m looking for more efficiently, and not redundantly look at books that aren’t even available.<s>
+
+12. <s>As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status, so that I know what book it is, who it belongs to, and create a request on said book.<s>
 
 # Requesting 
-13. As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can read it.
+13.<s> As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can read it.<s>
+
 14. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can track which book belongs to who and what the book is about.
 15. As an owner, I want to be notified of a request, so that I can accept/decline the requests.
 16. As an owner, I want to view all the requests on one of my books, so that I can check all the requests on the selected book and be able to see how many requests there are.
@@ -45,7 +54,7 @@
 28. As an owner or borrower, I want to view any attached photograph for a book, so that I can get an idea of the condition of the book.
 
 # Location
-29. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
+29.As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
 30. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
 # Wow Feature 1: Instant Messaging
