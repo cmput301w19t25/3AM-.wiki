@@ -3,15 +3,16 @@
 # Books
 1. <s>As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can differentiate books amongst each other. </s>
 
-2. As an owner, I want the book description by scanning it off the book (at least the ISBN), so that I don’t have to waste time typing the details in.
+2. <s>As an owner, I want the book description by scanning it off the book (at least the ISBN), so that I don’t have to waste time typing the details in. </s>
 
-3.<s> As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can tell whether I can borrow a book as a borrower, or to get the current status of each of my owned books.<s>
+3.<s> As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed, so that I can tell whether I can borrow a book as a borrower, or to get the current status of each of my owned books.</s>
 
-4. <s>As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track each book's status.<s>
+4. <s>As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers, so that I am able to track each book's status.</s>
 
-5.<s> As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.<s>
+5.<s> As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.</s>
 
 6. As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs.
+
 7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
 
 # User profile
