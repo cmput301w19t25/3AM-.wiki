@@ -11,7 +11,7 @@
 
 5.<s> As an owner, I want to view a list of all my books, filtered by status, so that I am able to quickly go through which book type (status) I currently am interested in checking.</s>
 
-6. As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs.
+6. <s>As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs. </s>
 
 7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
 
@@ -30,23 +30,23 @@
 # Requesting 
 13.<s> As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can read it.<s>
 
-14. As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can track which book belongs to who and what the book is about.
+14. <s> As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can track which book belongs to who and what the book is about. </s>
 15. As an owner, I want to be notified of a request, so that I can accept/decline the requests.
-16. As an owner, I want to view all the requests on one of my books, so that I can check all the requests on the selected book and be able to see how many requests there are.
+16. <s> As an owner, I want to view all the requests on one of my books, so that I can check all the requests on the selected book and be able to see how many requests there are. </s>
  
 # Accepting
-17. As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This will help me lend out my book and decline other requests that are piling up on the book.
-18. As an owner, I want to decline a request on one of my books, so that the person is notified that I, as the owner, am unwilling to lend out my book to the requester, or have accepted a request already.
+17. <s> As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This will help me lend out my book and decline other requests that are piling up on the book. </s>
+18. <s> As an owner, I want to decline a request on one of my books, so that the person is notified that I, as the owner, am unwilling to lend out my book to the requester, or have accepted a request already. </s>
 19. As a borrower, I want to be notified of an accepted request, so that I know that the owner accepted my request, or if I should look for another owner who owns the same book.
-20. As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about.
+20. <s> As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about. </s>
 
 # Borrowing
 21. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can forgo the hassle of entering it by hand and let the app know that the status of the book is "borrowed".
 22. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can forgo the hassle of entering it by hand and let the app know that I have acknowledged the status of the book has changed to "borrowed."
-23. As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can track which books I am currently borrowing and which books I should consider returning.
+23. <s> As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can track which books I am currently borrowing and which books I should consider returning. </s>
 
 # Returning
-24. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that I can forgo the hassle of entering it by hand.
+24. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that I can forgo the hassle of entering it by hand. 
 25. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that I can forgo the hassle of entering it by hand.
 
 # Photograph
