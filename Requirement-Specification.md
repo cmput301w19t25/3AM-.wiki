@@ -51,11 +51,11 @@
 
 # Photograph
 26. <s>As an owner, I want to optionally attach a photograph to a book of mine, so that I can quickly identify the book from the picture and show its condition to the borrowers. </s>
-27. <s> As an owner, I want to delete any attached photograph for a book of mine, so that I can update the condition of the book. </s>
+27. As an owner, I want to delete any attached photograph for a book of mine, so that I can update the condition of the book.
 28. <s> As an owner or borrower, I want to view any attached photograph for a book, so that I can get an idea of the condition of the book. </s>
 
 # Location
-29.As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
+29. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
 30. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up.
 
 # Wow Feature 1: Instant Messaging
