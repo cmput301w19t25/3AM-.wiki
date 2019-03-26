@@ -1,3 +1,3 @@
  UML class diagram of the most important classes, interfaces, and relationships (updated for Part 4):
 
-![UML](https://raw.githubusercontent.com/cmput301w19t25/3AM-/master/doc/3amUML.png)
+![image](https://user-images.githubusercontent.com/33791640/54963578-df99cf80-4f2e-11e9-9c37-c727bf43637d.png)
