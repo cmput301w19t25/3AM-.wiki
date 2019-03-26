@@ -13,7 +13,7 @@
 
 6. <s>As an owner, I want to view and edit a book description in my books, so that I can make changes to book descriptions with incorrect inputs. </s>
 
-7. As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it.
+7. <s> As an owner, I want to delete a book in my books, so that if I no longer have a particular book in my possession, I can remove it. </s>
 
 # User profile
 8.<s> As an owner or borrower, I want a profile with a unique username and my contact information, so that any information I store belongs to my user profile and can be kept and referenced later.<s>
@@ -41,16 +41,16 @@
 20. <s> As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about. </s>
 
 # Borrowing
-21. As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can forgo the hassle of entering it by hand and let the app know that the status of the book is "borrowed".
-22. As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can forgo the hassle of entering it by hand and let the app know that I have acknowledged the status of the book has changed to "borrowed."
+21. <s>As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed, so that I can forgo the hassle of entering it by hand and let the app know that the status of the book is "borrowed". </s>
+22. <s>As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it, so that I can forgo the hassle of entering it by hand and let the app know that I have acknowledged the status of the book has changed to "borrowed." </s>
 23. <s> As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username, so that I can track which books I am currently borrowing and which books I should consider returning. </s>
 
 # Returning
-24. As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that I can forgo the hassle of entering it by hand. 
-25. As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that I can forgo the hassle of entering it by hand.
+24. <s> As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available, so that I can forgo the hassle of entering it by hand. </s> 
+25. <s> As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available, so that I can forgo the hassle of entering it by hand. </s>
 
 # Photograph
-26. <s>As an owner, I want to optionally attach a photograph to a book of mine, so that I can quickly identify the book from the picture and show its condition to the borrowers. </s>
+26. <s> As an owner, I want to optionally attach a photograph to a book of mine, so that I can quickly identify the book from the picture and show its condition to the borrowers. </s>
 27. As an owner, I want to delete any attached photograph for a book of mine, so that I can update the condition of the book.
 28. <s> As an owner or borrower, I want to view any attached photograph for a book, so that I can get an idea of the condition of the book. </s>
 
