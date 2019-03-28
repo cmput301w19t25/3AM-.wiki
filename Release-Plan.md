@@ -110,14 +110,17 @@
 *4 points*
 * US 05.04.01: As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 
-##### Wow Feature User Stories:
-*Story Points: March 20th* 
-
 *5 points*
 * US 02.01.01: As an owner or borrower, I want a profile with a unique username and my contact information.
 
 *4 points*
 * US 02.02.01: As an owner or borrower, I want to edit the contact information in my profile.
+
+
+
+
+##### Wow Feature User Stories:
+*Story Points: March 20th* 
 
 *6 points*
 1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
@@ -144,26 +147,6 @@
 *7 points*
 7. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not
 
-*9 points*
-* US 09.01.01: As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
-
-*7 points*
-* US 09.02.01: As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
-
-*8 points*
-* US 01.02.01: As an owner, I want the book description by scanning it off the book (at least the ISBN).
-
-*5 points*
-* US 06.01.01: As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
-
-*5 points*
-* US 06.02.01: As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
-
-*5 points*
-* US 07.01.01: As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
-
-*5 points*
-* US 07.02.01: As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
 ***
 
