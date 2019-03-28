@@ -18,7 +18,7 @@
 # User profile
 8.<s> As an owner or borrower, I want a profile with a unique username and my contact information, so that any information I store belongs to my user profile and can be kept and referenced later.<s>
 
-9. As an owner or borrower, I want to edit the contact information in my profile, so that if I entered wrong information or need to update my information I am able to do so.
+9. <s>As an owner or borrower, I want to edit the contact information in my profile, so that if I entered wrong information or need to update my information I am able to do so. </s>
 
 10. <s>As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can see what the user's profile contains and so that I may be able to contact them through their contact information in the profile description.<s>
 
@@ -55,8 +55,8 @@
 28. <s> As an owner or borrower, I want to view any attached photograph for a book, so that I can get an idea of the condition of the book. </s>
 
 # Location
-29. As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book.
-30. As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up.
+29. <s>As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book, so that borrowers know where to pick up the book. </s>
+30. <s>As a borrower, I want to view the geo location of where to receive a book I will be borrowing, so that I can know where to pick it up. </s>
 
 # Wow Feature 1: Instant Messaging
 
