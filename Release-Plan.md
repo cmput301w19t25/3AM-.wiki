@@ -123,21 +123,27 @@
 *Story Points: March 20th* 
 
 *6 points*
+
 1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
 
 *5 points*
+
 2. As an owner, I want to contact a person who previously borrowed one of my books so that I can give them back a bookmark that they forgot.
 
 *3 points*
+
 3. As an owner, I want to contact the borrower of my book so that I know the specific return location is.
 
 *4 points*
+
 4. As an owner, I want to contact the old borrower of my book so that I can charge them for causing damage on my book.
 
 *5 points*
+
 5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
 
 *3 points*
+
 6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
 
 #### March 25th
