@@ -31,13 +31,13 @@
 13.<s> As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can read it.<s>
 
 14. <s> As a borrower, I want to view a list of books I have requested, each book with its description, and owner username, so that I can track which book belongs to who and what the book is about. </s>
-15. As an owner, I want to be notified of a request, so that I can accept/decline the requests.
+15. <s>As an owner, I want to be notified of a request, so that I can accept/decline the requests. </s>
 16. <s> As an owner, I want to view all the requests on one of my books, so that I can check all the requests on the selected book and be able to see how many requests there are. </s>
  
 # Accepting
 17. <s> As an owner, I want to accept a request on one of my books. (Any other requests are declined.) This will help me lend out my book and decline other requests that are piling up on the book. </s>
 18. <s> As an owner, I want to decline a request on one of my books, so that the person is notified that I, as the owner, am unwilling to lend out my book to the requester, or have accepted a request already. </s>
-19. As a borrower, I want to be notified of an accepted request, so that I know that the owner accepted my request, or if I should look for another owner who owns the same book.
+19. <s>As a borrower, I want to be notified of an accepted request, so that I know that the owner accepted my request, or if I should look for another owner who owns the same book. </s>
 20. <s> As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can keep track of all the books I have borrowed and see who the book is from and what it's about. </s>
 
 # Borrowing
@@ -61,12 +61,12 @@
 # Wow Feature 1: Instant Messaging
 
 ### User Stories:
-1. As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs.
-2. As an owner, I want to contact a person who previously borrowed one of my books so that I can give them back a bookmark that they forgot.
-3. As an owner, I want to contact the borrower of my book so that I know the specific return location is.
-4. As an owner, I want to contact the old borrower of my book so that I can charge them for causing damage on my book.
-5. As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed.
-6. As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.)
+1. <s>As a borrower, I want to be able to chat with the book owner so that I can ask if the book I'm borrowing meets my needs. </s>
+2. <s> As an owner, I want to contact a person who previously borrowed one of my books so that I can give them back a bookmark that they forgot. </s>
+3. <s> As an owner, I want to contact the borrower of my book so that I know the specific return location is. </s>
+4. <s> As an owner, I want to contact the old borrower of my book so that I can charge them for causing damage on my book. </s>
+5. <s> As a borrower, I want to be able to chat with the owner of the book so that I can cancel a request that I've placed. </s>
+6. <s> As a borrower, I want to be able to chat with the owner of the book so that I can ask about relevant information (condition of book, location compromises etc.) </s>
 
 ### Use Case(s) for Instant Messaging
 * Name: SendMessage
