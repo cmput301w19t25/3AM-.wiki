@@ -151,6 +151,7 @@
 #### *Story Points*
 
 *7 points*
+
 7. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not
 
 
