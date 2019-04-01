@@ -83,26 +83,3 @@ Basic Flow:
 3. User presses the send button. 
 4. The message is sent and displayed in the current view.
 
-# Wow Feature 2: Reviews/Reputation of Users
-
-### User Stories:
-1. As an owner, I want to create reviews for users that have borrowed my book so that I can let other users know if the particular user is trustworthy or not.
-
-### Use Case(s) for Reviews/Reputation of Users:
-* Name: WriteReviewForUser
-* Participating actor: Book owner, book borrower.
-* Goal: Write a review.
-* Trigger: The owner has finished scanning his book.
-* Precondition: 
-  * The owner wants to write a review.
-  * The owner received his book.
-* Postcondition: The borrower's profile contains the newly added review.
-
-Basic flow:
-
-1. User is prompted by the app whether he wants to create a review towards the borrower.
-2. User enters a rating from 0 to 5 stars.
-3. User may elaborate by entering a text review in the field provided. 
-4. User presses post review button.
-5. User's review is added to the borrower's profile.
-
