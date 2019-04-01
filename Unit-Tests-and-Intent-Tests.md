@@ -1,0 +1,1 @@
+The unit and intent tests can be found in the test directory found in the app/src folder. To run them, be sure to have an account loggged into the app.

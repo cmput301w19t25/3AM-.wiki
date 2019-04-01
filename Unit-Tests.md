@@ -1,1 +1,0 @@
-The unit tests can be found in the test directory found in the app/src folder.
